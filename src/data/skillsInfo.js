@@ -6,52 +6,60 @@ import pensamentoCritico from '../img/pensamento-critico.svg';
 const skillsInfo = {
   hardSkills: [
     {
-      name: 'Javascript',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
+      name: 'C#',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg',
     },
     {
-      name: 'HTML',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
+      name: '.NET',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg',
     },
     {
-      name: 'CSS',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg',
+      name: 'ASP.NET Core',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg',
+    },
+    {
+      name: 'PostgreSQL',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg',
+    },
+    {
+      name: 'SQL Server',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg',
+    },
+    {
+      name: 'RabbitMQ',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg',
+    },
+    {
+      name: 'Redis',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg',
+    },
+    {
+      name: 'AWS',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg',
+    },
+    {
+      name: 'Kubernetes',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg',
+    },
+    {
+      name: 'Docker',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg',
+    },
+    {
+      name: 'TypeScript',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
     },
     {
       name: 'React',
       srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
     },
     {
-      name: 'Bootstrap',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg',
+      name: 'Blazor',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blazor/blazor-original.svg',
     },
     {
-      name: 'Tailwind CSS',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg',
-    },
-    {
-      name: 'MySQL',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-plain.svg',
-    },
-    {
-      name: 'Node.js',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
-    },
-    {
-      name: 'Express.js',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg',
-    },
-    {
-      name: 'Sequelize',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg',
-    },
-    {
-      name: 'Typescript',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg',
-    },
-    {
-      name: 'Docker',
-      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg',
+      name: 'Git',
+      srcIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg',
     },
   ],
   softSkills: [

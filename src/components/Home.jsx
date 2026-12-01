@@ -16,7 +16,7 @@ const Home = () => {
           <p className="text-xl text-gray-800 dark:text-gray-200 text-center md:text-left">{subtitle}</p>
           <button onClick={(e) => {
             e.preventDefault();
-            window.open('https://drive.google.com/file/d/1G06CWNtJZ_GZIU-CLmpcOuL0meiLx36O/view?usp=sharing', '_blank')
+            window.open('/curriculo-thomas-ravache.pdf', '_blank')
           }} target="_blank" rel="noreferrer" className="block mt-8 mx-auto md:mx-0 text-2xl py-3 px-6 text-red-50 font-semibold rounded bg-indigo-500">Download CV</button>
         </div>
       </div>

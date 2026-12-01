@@ -1,6 +1,6 @@
 const homeInfo = {
-  title: 'Olá! Sou o Thomas, e sou Desenvolvedor Full Stack Jr.',
-  subtitle: 'Apaixonado por tecnologia, e sempre em busca de novos aprendizados.',
+  title: 'Olá! Sou o Thomas, Engenheiro de Software Backend .NET.',
+  subtitle: 'Construo sistemas distribuídos em produção com C#, Microsoft Orleans, RabbitMQ, PostgreSQL e AWS.',
 };
 
 export default homeInfo;

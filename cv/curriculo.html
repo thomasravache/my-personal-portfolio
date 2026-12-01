@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Currículo — Thomas Ravache dos Santos</title>
+<style>
+  @page { size: A4; margin: 8mm 12mm; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1f2328; font-size: 8.9pt; line-height: 1.3; margin: 0; }
+  h1 { font-size: 19pt; margin: 0; letter-spacing: .3px; }
+  .role { font-size: 11.5pt; font-weight: 600; color: #3b4fd8; margin: 2px 0 6px; }
+  .contact { font-size: 9pt; color: #444; }
+  .contact span + span::before { content: " · "; color: #999; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .8px; color: #3b4fd8; border-bottom: 1.2px solid #3b4fd8; padding-bottom: 2px; margin: 8px 0 4px; }
+  p { margin: 0 0 4px; }
+  .job { margin-bottom: 5px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-title { font-weight: 700; }
+  .job-company { font-weight: 600; color: #333; }
+  .dates { color: #555; font-size: 9pt; white-space: nowrap; }
+  .sub { color: #555; font-size: 9pt; margin-bottom: 2px; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin-bottom: 1px; }
+  .skills { display: grid; grid-template-columns: 128px 1fr; gap: 1px 8px; }
+  .skills b { color: #333; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+</style>
+</head>
+<body>
+
+<h1>Thomas Ravache dos Santos</h1>
+<div class="role">Engenheiro de Software Backend .NET</div>
+<div class="contact">
+  <span>São Paulo, SP</span><span>(11) 94448-4518</span><span>thomasravache31@gmail.com</span><span>linkedin.com/in/thomasravache</span><span>github.com/thomasravache</span>
+</div>
+
+<h2>Resumo</h2>
+<p>Engenheiro de software backend com 4 anos em .NET/C#, focado em sistemas distribuídos de alta concorrência em produção. Hoje trabalho na plataforma de bingo e video bingo online do Bingão do Brasil: cerca de 40 microsserviços em .NET 8–10 com Microsoft Orleans, RabbitMQ, PostgreSQL e AWS EKS. Trabalho com TDD, integração com terceiros (carteira e autenticação da BetMGM), migração de mensageria e de banco sem downtime, e uso de IA no desenvolvimento com Spec-Driven Development.</p>
+
+<h2>Experiência</h2>
+
+<div class="job">
+  <div class="job-head"><div><span class="job-title">Desenvolvedor Backend .NET</span> · <span class="job-company">Bingão do Brasil</span></div><span class="dates">09/2025 – atual</span></div>
+  <div class="sub">São Paulo · Híbrido · Plataforma de bingo e video bingo online</div>
+  <ul>
+    <li>Desenvolvimento e sustentação de ~40 microsserviços .NET 8–10 (Microsoft Orleans, ASP.NET Core): salas e rodadas, carteira, missões, ranking, identidade e backoffice.</li>
+    <li>Criei a biblioteca interna de mensageria sobre RabbitMQ (filas particionadas e ordenadas, health checks, troca de transporte por feature flag) e migrei de SNS/SQS para RabbitMQ os fluxos críticos de carteira, estornos, eventos de jogo e projeções, com outbox, idempotência e sem downtime.</li>
+    <li>Integração da carteira e da autenticação com a BetMGM (débito, crédito, estorno, sessões do jogador), com resiliência, logs sem token nem dados sensíveis e mock da API para QA.</li>
+    <li>Migração de SQL Server para PostgreSQL em Missões, PromoTools, Backoffice, Projeções e Game API, incluindo o cluster e o grain storage do Orleans e ferramentas de cópia de dados com verificação e rollback.</li>
+    <li>IaC e GitOps no AWS EKS (RabbitMQ 4.3 em dev, QA e sandbox), Redis Pub/Sub com startup resiliente, OpenTelemetry e quality gate com SonarQube.</li>
+    <li>Práticas de IA do time: Spec-Driven Development com agentes, skills compartilhadas e um agente que analisa exceções em produção.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><span class="job-title">Desenvolvedor Backend Pleno</span> · <span class="job-company">Hypesoft</span></div><span class="dates">03/2025 – 08/2025</span></div>
+  <div class="sub">Alocado no Bingão do Brasil, que me contratou diretamente em 09/2025</div>
+  <ul>
+    <li>Backend .NET dos serviços de bingo, video bingo, inventário, conta e identidade (Orleans, ASP.NET Core, EF Core, AWS SQS/SNS).</li>
+    <li>BFF de operadores (Clean Architecture, MediatR) com webhooks de prêmios, workers de processamento de dados e testes unitários.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><span class="job-title">Analista de Desenvolvimento Júnior → Pleno</span> · <span class="job-company">Advice Compliance Solutions</span></div><span class="dates">05/2023 – 03/2025</span></div>
+  <ul>
+    <li>Criação e manutenção de APIs em ASP.NET Core e de interfaces em Blazor para sistemas de compliance, incluindo o AudiCon, sistema interno de controle e gestão de auditorias.</li>
+    <li>Sustentação de sistemas em produção com SQL Server e Azure DevOps. Promovido a Pleno em 01/2025.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><span class="job-title">Desenvolvedor Full Stack Jr.</span> · <span class="job-company">Conveste Serviços Financeiros</span></div><span class="dates">05/2022 – 05/2023</span></div>
+  <ul>
+    <li>Criação e manutenção de APIs em ASP.NET Core e de interfaces front-end, e sustentação de sistemas de serviços financeiros.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head"><div><span class="job-title">Auxiliar Administrativo</span> · <span class="job-company">Marsil</span></div><span class="dates">05/2017 – 04/2021</span></div>
+</div>
+
+<h2>Competências técnicas</h2>
+<div class="skills">
+  <b>Linguagens</b><span>C#, TypeScript, JavaScript, SQL · front-end com React e Blazor</span>
+  <b>Backend</b><span>.NET 6–10, ASP.NET Core, Microsoft Orleans, EF Core, Dapper, MediatR, FluentValidation, Polly</span>
+  <b>Mensageria/dados</b><span>RabbitMQ, AWS SQS/SNS, Redis, PostgreSQL, SQL Server, padrão outbox, idempotência</span>
+  <b>Cloud e infra</b><span>AWS (EKS, Lambda, Secrets Manager), Docker, Kubernetes/Helm, GitOps, GitHub Actions, OpenTelemetry</span>
+  <b>Qualidade</b><span>TDD, xUnit, Testcontainers, Orleans TestingHost, FluentAssertions, Moq/NSubstitute, SonarQube</span>
+  <b>Arquitetura</b><span>Microsserviços, sistemas distribuídos, Clean Architecture, vertical slices, BFF, event-driven</span>
+  <b>IA</b><span>Spec-Driven Development com agentes (Claude Code), servidores MCP, agentes de análise de erros</span>
+</div>
+
+<h2>Projetos</h2>
+<ul>
+  <li><b>Malha.IO / MalhaOS</b>: cofundador. Plataforma de governança para times que desenvolvem com IA (workflow, gates de qualidade, evidência e aprovação humana). Selecionada para o Batch 11 da Rock New Ventures.</li>
+  <li><b>Projetos pessoais</b> (github.com/thomasravache): <b>Apogeu</b>, provedor B2B de crash games (.NET 10 modular, PostgreSQL, Redis, React, Aspire); <b>XO Arena</b>, jogo da velha multiplayer (.NET Aspire, Blazor Server); <b>Vitrine</b>, assistente para vendedores do Mercado Livre; servidores MCP para Claude (Organizze, Google Tasks).</li>
+</ul>
+
+<div class="two">
+  <div>
+    <h2>Formação</h2>
+    <p><b>Análise e Desenvolvimento de Sistemas</b>, UNINOVE, 2023</p>
+    <p><b>Gestão Financeira</b>, UNINOVE, 2019</p>
+  </div>
+  <div>
+    <h2>Idiomas</h2>
+    <p><b>Português</b>: nativo</p>
+    <p><b>Inglês</b>: leitura técnica e documentação</p>
+    <p class="sub">Cursos: Trybe (Front-end e Back-end), balta.io (ASP.NET, Blazor, EF Core, Dapper)</p>
+  </div>
+</div>
+
+</body>
+</html>

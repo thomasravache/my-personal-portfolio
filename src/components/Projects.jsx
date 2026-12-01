@@ -17,7 +17,7 @@ const Projects = () => {
               <div className="xl:w-1/3 md:w-1/2 p-4 flex" key={ title }>
                 <div className="bg-white flex flex-col justify-between dark:bg-gray-700 dark:text-gray-200 p-6 rounded-lg">
                   <div>
-                    <img className="lg:h-60 xl:h-56 md:h-64 sm:h-72 xs:h-72 h-72 rounded w-full object-cover object-center mb-6 justify-self-start" src={srcImage} alt="Size 720x400" loading="lazy"/>
+                    { srcImage && <img className="lg:h-60 xl:h-56 md:h-64 sm:h-72 xs:h-72 h-72 rounded w-full object-cover object-center mb-6 justify-self-start" src={srcImage} alt={title} loading="lazy"/> }
                     <h2 className="text-lg text-gray-900 dark:text-gray-100 font-medium title-font mb-4 justify-self-start">{ title }</h2>
                   </div>
                   <p className="leading-relaxed text-base">{ description }</p>
