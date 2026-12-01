@@ -1,7 +1,7 @@
 const aboutInfo = {
   personalInfo: [
-    'Comecei na área administrativa, automatizando planilhas com VBA para resolver problemas do dia a dia, e foi assim que a tecnologia virou profissão. Desde 2022 trabalho com desenvolvimento de software, hoje focado em backend .NET.',
-    'Atualmente trabalho na plataforma de bingo e video bingo online do Bingão do Brasil: cerca de 40 microsserviços em .NET com Microsoft Orleans, mensageria com RabbitMQ, PostgreSQL e Kubernetes na AWS. Gosto de TDD, de migrar sistemas críticos sem downtime e de usar IA no desenvolvimento com Spec-Driven Development. Também sou cofundador da Malha.IO, startup selecionada para o Batch 11 da Rock New Ventures.',
+    'Comecei na área financeira de uma distribuidora, automatizando conciliações com VBA, e foi assim que a programação virou profissão. Desde 2022 trabalho com C#/.NET: auditoria de recebíveis imobiliários (Conveste), compliance regulatório para bancos e seguradoras (Advice) e, nos últimos 15 meses, uma plataforma de jogos online com cerca de 40 microsserviços (Bingão do Brasil).',
+    'Gosto de sistemas com consistência transacional: carteira digital, mensageria com outbox e idempotência, migrações de banco sem perda de dados e TDD com testes de integração reais. Também uso IA no dia a dia com Spec-Driven Development. Sou formado em Análise e Desenvolvimento de Sistemas e em Gestão Financeira, e estou disponível para novos desafios.',
   ]
 };
 
