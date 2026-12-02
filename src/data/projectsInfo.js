@@ -6,12 +6,6 @@ const projectsInfo = [
     tags: ['dotnet', 'csharp', 'postgresql', 'redis', 'react', 'aspire'],
   },
   {
-    title: 'XO Arena',
-    description: 'Jogo da velha multiplayer em tempo real, construído como monólito modular com .NET Aspire e Blazor Server.',
-    projectLink: 'https://github.com/thomasravache/xo-arena',
-    tags: ['dotnet', 'blazor', 'aspire', 'realtime'],
-  },
-  {
     title: 'Vitrine',
     description: 'Assistente de anúncios e de respostas para vendedores do Mercado Livre, em C#.',
     projectLink: 'https://github.com/thomasravache/vitrine',
